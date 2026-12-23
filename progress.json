@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T21:08:35.114Z",
+  "generated_at": "2026-12-23T18:43:43.880Z",
   "items": {
     "problem:83": {
       "kind": "problem",
@@ -927,6 +927,19 @@
       "last_pushed_at": "2026-12-19T21:08:33.880Z",
       "language": "python",
       "lines": 12
+    },
+    "problem:334": {
+      "kind": "problem",
+      "id": "334",
+      "title": "Cholesky Decomposition",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/334",
+      "path": "problems/0334-cholesky-decomposition",
+      "first_solved_at": "2026-12-23T13:13:44.955Z",
+      "last_pushed_at": "2026-12-23T13:13:44.955Z",
+      "language": "python",
+      "lines": 42
     }
   }
 }
